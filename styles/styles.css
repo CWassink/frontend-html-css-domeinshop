@@ -9,20 +9,28 @@ Table of Contents:
         3.4 Faq
         3.5 Footer
 ////////////////////////////////////////////////////////////////////////*/
-
+* {
+    box-sizing: border-box;
+}
 
 
 /*////////////////////////
     1. Global Styles
+     (grijs #899CA0 en donkergroen #1C2B32)
 ////////////////////////*/
+body {
+    font-family: "Cause", cursive;
+    font-optical-sizing: auto;
+    font-weight: normal;
+    font-style: normal;
+    margin: 0;
+}
 
 
 
 /*////////////////////////
     2. Typography
 ////////////////////////*/
-
-
 
 /*////////////////////////
     3. Areas
@@ -31,6 +39,70 @@ Table of Contents:
 
 
 /*///////////// 3.1 Header /////////////*/
+header div {
+    max-width: 1000px;
+    width: 100%;
+    height: 100%;
+    margin: 0 auto;
+    padding-top: 15px;
+    padding-bottom: 100px;
+    text-align: center;
+}
+
+header {
+    background-image: url("../assets/images/mountains.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 400px;
+}
+
+
+input {
+    border-width: 1px;
+    height: 40px;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-top-right-radius:0;
+    border-bottom-right-radius:0;
+    background-color: transparent;
+    color: #1C2B32;
+
+    display: inline-block;
+    vertical-align: middle;
+
+    text-align: left;
+    padding: 0 15px;
+}
+
+button {
+    border-width: 1px;
+    height: 40px;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: -5px;
+    text-align: center;
+    padding: 0 15px;
+
+    background-color: #1C2B32;
+    color: white;
+
+}
+
+header div h1 {
+    font-size: 100px;
+    color: #1C2B32;
+    line-height: 1.2;
+
+    margin-top: 0;
+    margin-bottom: 10px;
+
+
+}
 
 
 
